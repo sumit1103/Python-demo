@@ -1,0 +1,19 @@
+a_22="chandra"
+b=154
+c=154.00
+d=True
+e=False
+f=None
+print(a_22)
+print(b)
+print(c)
+print(d)
+print(e)
+print(f)
+# type of variable
+print(type(a_22))
+print(type(b))
+print(type(c))
+print(type(d))
+print(type(e))
+print(type(f))
